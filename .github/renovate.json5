@@ -1,6 +1,10 @@
 {
   $schema: "https://docs.renovatebot.com/renovate-schema.json",
-  extends: ["config:best-practices", ":automergeStableNonMajor"],
+  extends: [
+    "config:best-practices",
+    "github>Kab1r-Admin/dep-review",
+    ":automergeStableNonMajor",
+  ],
   packageRules: [
     {
       // Digest updates preserve the selected release while refreshing the
